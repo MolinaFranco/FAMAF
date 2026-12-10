@@ -13,3 +13,6 @@
 [submodule "4to-Famaf"]
 	path = 4to-Famaf
 	url = git@github.com:MolinaFranco/4to-Famaf.git
+[submodule "CursosECI"]
+	path = CursosECI
+	url = git@github.com:MolinaFranco/CursosECI.git
